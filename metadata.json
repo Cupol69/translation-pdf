@@ -1,0 +1,6 @@
+{
+  "name": "DocTranslate MD",
+  "description": "Дословный поглавный перевод PDF-отчётов на русский язык в Markdown с извлечением оглавления, таблиц и значений графиков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
